@@ -21,7 +21,7 @@ The styling is not an API call. It is plain, tested math on the phone, so it wor
 
 A GLP-1 care product I engineered with an orthopedic surgeon and an endocrinologist. The assessment branches as you answer, and typed rules the doctors can read turn those answers into a risk tier. No model makes a clinical call. It was built and not launched to patients.
 
-[Code](https://github.com/nelsonsaenz1/metaortho) · [Try the assessment](https://metaortho.com/assessment) · [How it is built](https://nelsonsaenz.vercel.app/metaortho)
+[Try the assessment](https://metaortho.com/assessment) · [How it is built](https://nelsonsaenz.vercel.app/metaortho)
 
 ### Agent systems
 
